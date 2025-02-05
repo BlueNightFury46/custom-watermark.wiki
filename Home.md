@@ -29,6 +29,8 @@ Custom-watermark has some tags that use in game data to allow for a more customi
 <br>
 `{date}` - shows the current date 
 <br>
+`{username}` - displays your username
+<br>
 
 *To show the data, put the tags (with the brackets) in any part of your watermark text. Here is an example:*
 
