@@ -4,7 +4,7 @@ This mod adds a customisable watermark to your client that you can modify and ed
 
 ## Keybinds
 ### `watermark.gui` - `Opens the custom-watermark gui (set to the V key by default)`
-### `watermark.cycle` - `Cycles the watermark colour without opening the GUI (set to the / key by default, if it doesn't work please check if / is already bound to something)
+### `watermark.cycle` - `Cycles the watermark colour without opening the GUI (set to the / key by default, if it doesn't work please check if / is already bound to something)`
 <br>
 
 ## Colour options
