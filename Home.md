@@ -1,9 +1,10 @@
 # Custom-watermark
-> This mod adds a customisable watermark to your client that you can modify and edit using the built-in GUI
+This mod adds a customisable watermark to your client that you can modify and edit using the built-in GUI
 <br><br>
 
 ## Keybinds
 ### `watermark.gui` - `Opens the custom-watermark gui (set to the V key by default)`
+### `watermark.cycle` - `Cycles the watermark colour without opening the GUI (set to the / key by default, if it doesn't work please check if / is already bound to something)
 <br>
 
 ## Colour options
@@ -16,6 +17,12 @@ Here are the colour options currently implemented in the mod, more will be imple
 ### `blue`
 ### `green`
 ### `yellow`
+### `orange`
+### `pink`
+### `pastel red`
+### `pastel blue`
+### `pastel green`
+### `pastel yellow`
 <br><br>
 
 ## Custom tags
@@ -60,6 +67,13 @@ custom-watermark.json
 
 ### How to temporarily disable the watermark
 To temporarily disable the watermark, remove all of the text from the watermark text bar and press the "apply changes" button
+
+### 1.0 Notice
+To anyone running version 1.0, please note that the mod may come up with the name "pumpkin", as 1.0's mod id wasn't refractored from the original id that came from what this project was initially meant to be (a halloween mod)
+
+### Modpack usage notice
+You may use this mod for any modpacks, as long as the modpack follows terms of the GPL v3 License this mod uses.
+
 
 
 
