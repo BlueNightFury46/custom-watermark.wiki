@@ -23,6 +23,7 @@ Here are the colour options currently implemented in the mod, more will be imple
 ### `pastel blue`
 ### `pastel green`
 ### `pastel yellow`
+### `pastel pink`
 <br><br>
 
 ## Custom tags
@@ -38,6 +39,16 @@ Custom-watermark has some tags that use in game data to allow for a more customi
 <br>
 `{username}` - displays your username
 <br>
+`{x}` - displays your x coordinates
+<br> 
+`{x}` - displays your y coordinates
+<br>
+`{x}` - displays your z coordinates
+<br>
+
+#### Tag aliases:
+`{hp}` - alias of `{health}`
+`{player}` - alias of `{username}`
 
 *To show the data, put the tags (with the brackets) in any part of your watermark text. Here is an example:*
 
@@ -45,8 +56,8 @@ Custom-watermark has some tags that use in game data to allow for a more customi
 
 This will show up as:
 
-```fps=144, health=18.2```
-*The 144 fps and 18.2 health are just example numbers*
+```fps=144, health=18```
+*The 144 fps and 18 health are just example numbers*
 
 
 ## Json config
@@ -73,8 +84,6 @@ To anyone running version 1.0, please note that the mod may come up with the nam
 
 ### Modpack usage notice
 You may use this mod for any modpacks, as long as the modpack follows terms of the GPL v3 License this mod uses.
-
-
 
 
 
