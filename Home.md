@@ -45,6 +45,9 @@ Custom-watermark has some tags that use in game data to allow for a more customi
 <br>
 `{x}` - displays your z coordinates
 <br>
+`{moonphase}` - This tag shows the current Moon phase in text form (for example "Full Moon")<br>
+`{moon}` - This tag is basically the same as the `{moonphase}` tag, but instead displays it as an integer (such as "1" for a full Moon, see the Minecraft wiki [here](https://minecraft.fandom.com/wiki/Moon) for the full list)
+<br>
 
 #### Tag aliases:
 `{hp}` - alias of `{health}`
